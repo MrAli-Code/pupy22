@@ -4,8 +4,6 @@ pefile
 pyyaml
 rsa
 netaddr
-ecdsa==0.13.3
-paramiko==2.0.2
 tinyec
 psutil
 netifaces
